@@ -7,6 +7,8 @@ Original file is located at
     https://colab.research.google.com/drive/1Wf-VIYFKgS53Y_nA7qW-SFIQaIekRw4p
 """
 
+# 실습 1
+
 import numpy as np
 
 np.set_printoptions(precision=4, floatmode="fixed", suppress=True)
@@ -59,7 +61,7 @@ print(f"공분산(x1, x2) = {C[0, 1]:.4f}")
 
 print("\nNumPy 결과와 일치:", np.allclose(C, C_numpy))
 
-import numpy as np
+# 실습 2
 
 np.set_printoptions(precision=4, floatmode="fixed", suppress=True)
 
@@ -91,3 +93,4 @@ print(f"분산(x2) = {C[1, 1]:.4f}")
 print(f"공분산(x1, x2) = {C[0, 1]:.4f}")
 
 print("\nNumPy 결과와 일치:", np.allclose(C, C_numpy))
+
